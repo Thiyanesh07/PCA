@@ -1,0 +1,76 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+    text-align: center;
+    width: 600px;
+}
+
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #00c6ff;
+}
+
+
+input[type="number"] {
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 16px;
+    background: #f8f9fa;
+    transition: 0.2s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border: 2px solid #00c6ff;
+    background: #fff;
+}
+
+
+button {
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    border: none;
+    color: #fff;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+}
+
+
+h2 {
+    margin-top: 20px;
+    font-size: 24px;
+    color: #ffd32a;
+    background: #1e272e;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}

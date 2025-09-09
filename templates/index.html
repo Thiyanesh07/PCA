@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digit Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Handwritten Digit Classifier</h1>
+        <form action="/predict" method="post">
+            <p>Enter 64 pixel values (8x8 image flattened):</p>
+            {% for i in range(64) %}
+                <input type="number" name="{{i}}" step="1" min="0" max="16" required>
+                {% if (i+1) % 8 == 0 %}
+                    <br>
+                {% endif %}
+            {% endfor %}
+            <br>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if prediction_text %}
+            <h2>{{ prediction_text }}</h2>
+        {% endif %}
+    </div>
+</body>
+</html>
